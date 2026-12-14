@@ -1,0 +1,156 @@
+/* 暖米白、莫蘭迪陶橘：全域 */
+.app-root {
+    -fx-background-color: #F8F5EE;
+    -fx-font-family: "Microsoft JhengHei";
+    -fx-font-size: 13px;
+}
+.label { -fx-text-fill: #4B4B43; }
+.title {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #393D37;
+}
+.subtitle { -fx-font-size: 15px; -fx-text-fill: #817465; }
+.rail-icon {
+    -fx-background-color: #EAD9C7;
+    -fx-background-radius: 16px;
+    -fx-text-fill: #925C3E;
+    -fx-font-weight: bold;
+    -fx-font-size: 17px;
+    -fx-min-width: 65px;
+    -fx-pref-height: 60px;
+}
+.route-card {
+    -fx-padding: 15px 18px 9px 18px;
+    -fx-background-color: #EDE7DD;
+    -fx-background-radius: 13px;
+}
+.section-label, .field-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #716B61;
+}
+/* 路線圖 */
+.route-segment {
+    -fx-stroke: #C9C5BA;
+    -fx-stroke-width: 3px;
+    -fx-stroke-line-cap: round;
+}
+.route-segment.active { -fx-stroke: #A97A5F; }
+.station-dot {
+    -fx-fill: #EDE7DD;
+    -fx-stroke: #B4ADA0;
+    -fx-stroke-width: 2px;
+}
+.station-dot.active {
+    -fx-fill: #A97A5F;
+    -fx-stroke: #F8F5EE;
+    -fx-stroke-width: 2px;
+}
+.station-name { -fx-font-size: 12px; -fx-text-fill: #857D72; }
+.station-name.active { -fx-font-weight: bold; -fx-text-fill: #925C3E; }
+/* 表單 */
+.combo-box, .text-field, .ticket-checkbox {
+    -fx-background-color: #FFFDF9;
+    -fx-background-radius: 9px;
+    -fx-border-color: #D9CFC2;
+    -fx-border-radius: 9px;
+    -fx-pref-height: 45px;
+    -fx-font-size: 15px;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #48423A;
+    -fx-padding: 7px 12px;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #FFFDF9;
+    -fx-border-color: #D9CFC2;
+}
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #EAD9C7;
+    -fx-text-fill: #654936;
+}
+.combo-box:focused, .text-field:focused { -fx-border-color: #A97A5F; }
+.text-field { -fx-padding: 10px 12px; -fx-text-fill: #48423A; }
+.ticket-checkbox { -fx-padding: 9px 12px; -fx-text-fill: #64584C; }
+.ticket-checkbox .box {
+    -fx-background-color: #FFFDF9;
+    -fx-border-color: #B6A89A;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+}
+.ticket-checkbox:selected .box { -fx-background-color: #A97A5F; }
+.ticket-checkbox:selected .mark { -fx-background-color: white; }
+/* 按鈕 */
+.swap-button {
+    -fx-background-color: #EEE6DA;
+    -fx-background-radius: 9px;
+    -fx-border-color: #D7CBBD;
+    -fx-border-radius: 9px;
+    -fx-text-fill: #925C3E;
+    -fx-font-size: 22px;
+    -fx-pref-height: 45px;
+    -fx-padding: 3px;
+    -fx-cursor: hand;
+}
+.swap-button:hover { -fx-background-color: #E4D6C6; }
+.query-button {
+    -fx-background-color: #A97A5F;
+    -fx-background-radius: 10px;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 47px;
+    -fx-cursor: hand;
+}
+.query-button:hover { -fx-background-color: #94664E; }
+.query-button:pressed { -fx-background-color: #82563F; }
+/* 車票 */
+.ticket-card {
+    -fx-background-color: #FFFDF9;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E3DBCF;
+    -fx-border-radius: 14px;
+}
+.ticket-header {
+    -fx-background-color: #E9E4D9;
+    -fx-background-radius: 13px 13px 0 0;
+    -fx-padding: 12px 19px;
+}
+.ticket-heading {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #746B60;
+}
+.ticket-body { -fx-padding: 18px 20px; }
+.journey-station {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4B5149;
+}
+.journey-arrow { -fx-font-size: 24px; -fx-text-fill: #BA987C; }
+.detail-label { -fx-font-size: 12px; -fx-text-fill: #80776B; }
+.detail-value { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #48423A; }
+.total-row {
+    -fx-border-color: #CFC4B6 transparent transparent transparent;
+    -fx-border-style: dashed;
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 13px 0 0 0;
+}
+.total-label { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #786E60; }
+.currency { -fx-font-size: 13px; -fx-text-fill: #A56E50; }
+.total-price {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 31px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A56E50;
+}
+.error-message {
+    -fx-background-color: #F0DCD5;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #965F4F;
+    -fx-padding: 10px 13px;
+}
+.note { -fx-font-size: 11px; -fx-text-fill: #93887A; }
